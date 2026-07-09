@@ -1,0 +1,109 @@
+/* Animated Background */
+
+.background{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    overflow:hidden;
+}
+
+.blob{
+    position:absolute;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    filter:blur(90px);
+    opacity:.35;
+    animation:float 12s ease-in-out infinite;
+}
+
+.blob1{
+    background:#2563EB;
+    top:-120px;
+    left:-120px;
+}
+
+.blob2{
+    background:#8B5CF6;
+    bottom:-120px;
+    right:-120px;
+    animation-delay:3s;
+}
+
+@keyframes float{
+
+0%,100%{
+transform:translate(0,0);
+}
+
+50%{
+transform:translate(60px,-50px);
+}
+
+}
+
+.hero-content{
+
+    animation:fadeLeft 1s ease;
+}
+
+.terminal{
+
+    animation:fadeRight 1s ease;
+}
+
+@keyframes fadeLeft{
+
+from{
+
+opacity:0;
+transform:translateX(-60px);
+
+}
+
+to{
+
+opacity:1;
+transform:none;
+
+}
+
+}
+
+@keyframes fadeRight{
+
+from{
+
+opacity:0;
+transform:translateX(60px);
+
+}
+
+to{
+
+opacity:1;
+transform:none;
+
+}
+
+}
+
+.hidden{
+
+opacity:0;
+
+transform:translateY(60px);
+
+transition:
+
+all .8s ease;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:none;
+
+}
