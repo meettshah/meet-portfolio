@@ -3,6 +3,7 @@
     .hero{
         flex-direction:column;
         text-align:center;
+        padding-top: 100px;
     }
 
     .hero-content{
@@ -17,5 +18,145 @@
     .about-details{
         grid-template-columns:1fr;
     }
+
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-form button{
+
+width:100%;
+
+}
+
+
+
+nav{
+
+    position:relative;
+
+}
+
+
+
+.navbar{
+
+    padding:20px 5%;
+
+}
+
+
+.nav-links{
+
+
+    position:absolute;
+
+    top:80px;
+
+    left:0;
+
+    width:100%;
+
+    background:#050b18;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    padding:30px 0;
+
+
+    transform:translateY(-150%);
+
+    transition:.4s;
+
+
+}
+
+
+.nav-links.active{
+
+    transform:translateY(0);
+
+}
+
+
+
+.hamburger{
+
+    display:block;
+
+}
+
+
+
+.nav-actions .resume-btn{
+
+    display:none;
+
+}
+
+
+
+
+
+
+
+section{
+
+    padding:80px 5%;
+
+}
+
+
+.hero{
+
+    text-align:center;
+
+}
+
+
+.buttons{
+
+    justify-content:center;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+.project-grid,
+.education-grid,
+.certification-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.timeline-item{
+
+    padding-left:45px;
+
+}
+
+.terminal pre{
+
+font-size:13px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
 
 }

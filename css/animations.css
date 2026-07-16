@@ -13,6 +13,7 @@
     height:450px;
     border-radius:50%;
     filter:blur(90px);
+    will-change:transform;
     opacity:.35;
     animation:float 12s ease-in-out infinite;
 }
@@ -44,12 +45,28 @@ transform:translate(60px,-50px);
 
 .hero-content{
 
-    animation:fadeLeft 1s ease;
+animation:fadeLeft .9s ease forwards;
+
 }
 
 .terminal{
 
-    animation:fadeRight 1s ease;
+animation:
+fadeRight .9s ease,
+floatCard 5s ease-in-out infinite 1s;
+
+}
+
+@keyframes floatCard{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
 }
 
 @keyframes fadeLeft{
@@ -95,8 +112,8 @@ opacity:0;
 transform:translateY(60px);
 
 transition:
-
-all .8s ease;
+opacity .8s ease,
+transform .8s ease;
 
 }
 
@@ -105,5 +122,52 @@ all .8s ease;
 opacity:1;
 
 transform:none;
+
+}
+
+/* .project-card{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+} */
+
+/* .education-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(0,217,255,.15);
+
+} */
+
+@media(prefers-reduced-motion:reduce){
+
+*{
+
+animation:none!important;
+
+transition:none!important;
+
+}
+
+}
+
+#typing-text::after{
+
+content:"|";
+
+animation:blink .7s infinite;
+
+}
+
+
+@keyframes blink{
+
+50%{
+
+opacity:0;
+
+}
 
 }

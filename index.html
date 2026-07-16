@@ -6,7 +6,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Meet Shah | Portfolio</title>
+    <title>Meet Shah | Software Engineer & Full Stack Developer</title>
+
+    <meta name="description" content="Meet Shah is a Software Engineer and Full Stack Developer specializing in Go, JavaScript, PostgreSQL, and building scalable web applications.">
+    <meta name="keywords" content="Meet Shah, Software Engineer, Full Stack Developer, Go Developer, JavaScript Developer, PostgreSQL, Web Developer, Portfolio">
+    <meta name="author" content="Meet Shah">
+    <!-- Open Graph -->
+
+    <meta property="og:title" content="Meet Shah | Software Engineer & Full Stack Developer">
+    <meta property="og:description" content="Portfolio of Meet Shah showcasing full-stack projects, software development skills and experience.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/profile.jpg">
+    <meta property="og:url" content="YOUR_PORTFOLIO_URL">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,9 +31,7 @@
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/responsive.css">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
 </head>
 
 <body>
@@ -50,17 +59,23 @@
 
             <ul class="nav-links">
 
-                <li><a href="#about">About</a></li>
-
-                <li><a href="#skills">Skills</a></li>
-
-                <li><a href="#projects">Projects</a></li>
-
-                <li><a href="#experience">Experience</a></li>
-
-                <li><a href="#contact">Contact</a></li>
-
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                
             </ul>
+
+            <div class="hamburger">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
 
         </nav>
 
@@ -76,7 +91,7 @@
              Hero Section
         =========================== -->
 
-        <section class="hero">
+        <section id="home" class="hero">
 
             <!-- Left Side -->
 
@@ -105,6 +120,27 @@
 
                 <div class="buttons">
 
+                    <a href="#projects" class="primary-btn">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="primary-btn">
+                        Hire Me!
+                    </a>
+
+                    <a href="assets/resume/Meet_Shah_Resume.pdf"
+                    class="secondary-btn"
+                    download>
+
+                        <i class="fa-solid fa-download"></i>
+                        Resume
+
+                    </a>
+
+                </div>
+
+                <!-- <div class="buttons">
+
                     <button class="primary-btn" id="view-projects">
                         View Projects
                     </button>
@@ -113,7 +149,7 @@
                         Download Resume
                     </button>
 
-                </div>
+                </div> -->
 
             </div>
 
@@ -156,8 +192,7 @@ $
              (We'll build these together)
         ===================================== -->
 
-        <section id="about">
-            <section id="about" class="about">
+<section id="about" class="about">
 
         <h2 class="section-title">About Me</h2>
 
@@ -166,7 +201,7 @@ $
             <!-- Left Side -->
             <div class="about-image">
 
-                <img src="assets/images/profile.jpg"
+                <img src="assets/images/placeholder random image.jpeg"
                     alt="Meet Shah">
 
             </div>
@@ -207,7 +242,7 @@ $
             </div>
 
         </div>
-        </section>
+</section>
 
             <section id="skills" class="skills">
 
@@ -253,88 +288,119 @@ $
     </section>
 
 
-    <section id="projects" class="projects">
+<section id="projects" class="projects">
+    <div class="container">
 
-    <h2 class="section-title">Featured Projects</h2>
+        <div class="section-title">
+            <h2>Featured Projects</h2>
+            <p>Some projects I've worked on recently.</p>
+        </div>
 
-    <div class="projects-grid">
+        <div class="project-grid">
 
-        <!-- Project 1 -->
+            <div class="project-card hidden">
+                <div class="project-image">
+                    <img src="assets/images/ecometal.png" alt="EcoMetal">
+                </div>
 
-        <div class="project-card">
+                <div class="project-content">
+                    <h3>EcoMetal</h3>
 
-            <div class="project-image">
-                <img src="assets/images/project-school.jpg" alt="School ERP">
+                    <p>
+                        AI-powered e-waste management platform that automates
+                        metal collection, warehouse management and marketplace
+                        selling of recovered precious metals.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Go</span>
+                        <span>PostgreSQL</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="#" class="btn">Live Demo</a>
+                        <a href="#" class="btn secondary">GitHub</a>
+                    </div>
+                </div>
             </div>
 
-            <div class="project-content">
-
-                <h3>School ERP System</h3>
-
-                <p>
-
-                    A complete school management platform featuring attendance,
-                    notifications, AI tutor, online meetings, profile management,
-                    exams and much more.
-
-                </p>
-
-                <div class="tech-stack">
-
-                    <span>Go</span>
-                    <span>PostgreSQL</span>
-                    <span>JavaScript</span>
-
+            <div class="project-card hidden">
+                <div class="project-image">
+                    <img src="assets/images/atlas.png" alt="Atlas">
                 </div>
 
-                <div class="project-buttons">
+                <div class="project-content">
+                    <h3>Atlas LMS</h3>
 
-                    <a href="#" class="project-btn">Live Demo</a>
+                    <p>
+                        Learning Management System with dashboards for
+                        students, teachers and administrators including AI
+                        Tutor, Attendance, Calendar, Notifications and more.
+                    </p>
 
-                    <a href="#" class="project-btn secondary">
-                        GitHub
-                    </a>
+                    <div class="tech-stack">
+                        <span>Go</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                    </div>
 
+                    <div class="project-buttons">
+                        <a href="#" class="btn">Live Demo</a>
+                        <a href="#" class="btn secondary">GitHub</a>
+                    </div>
                 </div>
-
             </div>
 
         </div>
 
-        <!-- Project 2 -->
+    </div>
+</section>
 
-        <div class="project-card">
+<section id="experience" class="experience">
 
-            <div class="project-image">
-                <img src="assets/images/project-portfolio.jpg" alt="Portfolio">
-            </div>
+    <div class="container">
 
-            <div class="project-content">
+        <div class="section-title">
+            <h2>Experience</h2>
+            <p>My professional journey.</p>
+        </div>
 
-                <h3>Developer Portfolio</h3>
+        <div class="timeline">
 
-                <p>
+            <div class="timeline-item">
 
-                    A modern responsive developer portfolio with animations,
-                    glassmorphism UI and dark mode.
+                <div class="timeline-dot"></div>
 
-                </p>
+                <div class="timeline-content hidden">
 
-                <div class="tech-stack">
+                    <span class="timeline-date">
+                        June 2026 – August 2026
+                    </span>
 
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
+                    <h3>Web Development Intern</h3>
 
-                </div>
+                    <h4>Evolve Incorporation</h4>
 
-                <div class="project-buttons">
+                    <p>
+                        Worked on full-stack web development using Go,
+                        HTML, CSS, JavaScript and PostgreSQL. Built
+                        responsive UI components, integrated backend
+                        routes, optimized SQL queries and implemented
+                        interactive dashboard features.
+                    </p>
 
-                    <a href="#" class="project-btn">Live Demo</a>
-
-                    <a href="#" class="project-btn secondary">
-                        GitHub
-                    </a>
+                    <ul class="experience-list">
+                        <li>Developed responsive web pages</li>
+                        <li>Integrated frontend with Go backend</li>
+                        <li>Worked with PostgreSQL database</li>
+                        <li>Implemented notifications and dashboard modules</li>
+                        <li>Optimized SQL queries and fixed bugs</li>
+                    </ul>
 
                 </div>
 
@@ -346,24 +412,294 @@ $
 
 </section>
 
-        <section id="experience">
+<section id="education" class="education">
 
-        </section>
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Education</h2>
+            <p>My academic journey.</p>
+        </div>
+
+        <div class="education-grid">
+
+            <div class="education-card hidden">
+
+                <div class="education-icon">
+                    🎓
+                </div>
+
+                <h3>Bachelor of Technology</h3>
+
+                <h4>Computer Science and Engineering (AI-ML)</h4>
+
+                <p class="college">
+                    Adani University
+                </p>
+
+                <p class="duration">
+                    2023 – 2027
+                </p>
+
+                <p>
+                    Focused on Software Development, Web Technologies,
+                    Database Management Systems, Data Structures,
+                    Operating Systems and Artificial Intelligence.
+                </p>
+
+            </div>
+
+            <div class="education-card hidden">
+
+                <div class="education-icon">
+                    🏫
+                </div>
+
+                <h3>Higher Secondary (12th)</h3>
+
+                <h4>Science Stream</h4>
+
+                <p class="college">
+                    Infocity Junior Science college
+                </p>
+
+            </div>
+
+            <div class="education-card hidden">
+
+                <div class="education-icon">
+                    📘
+                </div>
+
+                <h3>Secondary School (10th)</h3>
+
+                <p class="college">
+                    St. Xavier's high School
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="certifications" class="certifications">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Certifications & Achievements</h2>
+            <p>Learning never stops.</p>
+        </div>
+
+        <div class="certification-grid">
+
+            <!-- Card 1 -->
+
+            <div class="certificate-card hidden">
+
+                <i class="fa-solid fa-award"></i>
+
+                <h3>Web Development Internship</h3>
+
+                <p>Evolve Incorporation</p>
+
+                <span>2026</span>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="certificate-card hidden">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Programming</h3>
+
+                <p>Completed multiple full-stack projects using Go, HTML, CSS, JavaScript and PostgreSQL.</p>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="certificate-card hidden">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Portfolio Projects</h3>
+
+                <p>Built responsive and modern web applications with clean UI/UX.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Let's Connect</h2>
+            <p>
+                I'm always open to discussing internships,
+                full-time opportunities, or exciting projects.
+            </p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- Contact Information -->
+             
+
+            <div class="contact-info">
+
+                <div class="contact-card">
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <div>
+                        <h3>Email</h3>
+                        <a href="mailto:meett9279@gmail.com">
+                            meett9279@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 84017 23262</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    <div>
+                        <h3>Linkedin</h3>
+                        <a href="https://www.linkedin.com/in/meet-shah-441676284" target="_blank">
+                            MeetShah
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fa-brands fa-github"></i>
+
+                    <div>
+                        <h3>GitHub</h3> GitHub link need to be updated
+                        <a href="https://www.linkedin.com/in/meet-shah-441676284" target="_blank">
+                            
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+                        <h3>Location</h3>
+                        <p>Gandhinagar, Gujarat, India</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+
+            <form class="contact-form">
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <h3>Meet Shah</h3>
+
+        <p>
+            Full Stack Web Developer | Building modern web applications
+            with clean UI and scalable backend systems.
+        </p>
+
+        <div class="footer-social">
+
+            <a href="https://github.com/your-username"
+               target="_blank">
+                <i class="fa-brands fa-github"></i> GitHub link need to be updated.
+            </a>
 
 
-        <section id="contact">
+            <a href="https://linkedin.com/in/meet-shah-441676284"
+               target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
 
-        </section>
+
+            <a href="mailto:meett9279@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Meet Shah. All rights reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
 
     </main>
 
-    <!-- ==========================
-         JavaScript
-    =========================== -->
+<button id="scrollTop">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
 
-    <script src="js/typing.js"></script>
-    <script src="js/script.js"></script>
 
+<script src="js/typing.js"></script>
+<script src="js/script.js"></script>
+<script src="js/scroll.js"></script>
 </body>
 
 </html>
